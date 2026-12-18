@@ -1,0 +1,14 @@
+[
+  ["Atlas-01", "Host", "Infraestrutura", "", "Online", "server", 12],
+  ["Orion-02", "Host", "Infraestrutura", "", "Online", "server", 18],
+  ["Vega-03", "Host", "Infraestrutura", "", "Online", "server", 25],
+  ["Portal", "Serviço", "Rede", "Atlas-01", "Online", "globe", 58],
+  ["DNS interno", "Serviço", "Rede", "Atlas-01", "Online", "network", 44],
+  ["Proxy reverso", "Serviço", "Rede", "Atlas-01", "Online", "shield", 85],
+  ["Arquivos", "Serviço", "Dados", "Orion-02", "Online", "folder", 73],
+  ["Banco de dados", "Serviço", "Dados", "Orion-02", "Online", "database", 97],
+  ["Backup", "Serviço", "Dados", "Orion-02", "Indisponível confirmado", "cloud", 0],
+  ["Streaming", "Serviço", "Mídia", "Vega-03", "Online", "play", 38],
+  ["Galeria", "Serviço", "Mídia", "Vega-03", "Não verificado", "image", 7],
+  ["Áudio", "Serviço", "Mídia", "Vega-03", "Online", "music", 67]
+]
