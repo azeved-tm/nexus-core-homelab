@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NEXUS CORE Universal · Prévia interativa</title><link rel="icon" href="__LOGO__">
+<style>
+@font-face{font-family:Manrope;src:url(data:font/woff2;base64,@MANROPE@);font-weight:200 800}
+*{box-sizing:border-box}html,body{height:100%;margin:0;color:#f1f8ff;background:#070e17;font:600 14px Manrope,sans-serif;overflow:hidden}
+body{display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 32%,#123443 0%,transparent 72%),linear-gradient(126deg,#0d1826,#080c14);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+header,button,nav,.tools,.brand,.status{display:flex;align-items:center}
+header{background:#0b131df0;padding:13px clamp(15px,3vw,60px);border-bottom:1px solid #253344;justify-content:space-between;gap:12px}
+.brand{font-size:15px;letter-spacing:1.2px;font-weight:800;gap:9px}.brand img{width:30px}.brand b{color:#61efd4}
+nav{padding:4px;border:1px solid #253444;border-radius:16px;background:#0d1723;gap:3px}
+button{color:#b4c3d6;background:transparent;font:700 13px Manrope;letter-spacing:-.12px;padding:0 15px;height:39px;border-radius:12px;border:0;gap:8px;cursor:pointer;justify-content:center;white-space:nowrap}
+button:hover{background:#1b2b3d;color:#fff}button[aria-pressed=true]{color:#60f4d8;background:#143e3c;box-shadow:inset 0 0 0 1px #286259}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.tools{gap:5px}.tools button{padding-inline:10px}.tools svg{width:20px;height:20px}.tools button:disabled{opacity:.35;cursor:default}
+main{position:relative;flex:1;min-height:0;isolation:isolate;overflow:hidden}
+main:before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(26.565deg,#61edde10 0 1px,transparent 1px 48px),repeating-linear-gradient(-26.565deg,#61edde10 0 1px,transparent 1px 48px);-webkit-mask-image:radial-gradient(ellipse 75% 100% at 50% 65%,black 14%,transparent 100%);pointer-events:none}
+.device{--r:42px;--pad:18px;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) scale(var(--zoom,1));border-radius:var(--r);padding:var(--pad);background:linear-gradient(150deg,#93aabc,#334357 28%,#627689 40%,#293747 78%,#748698);box-shadow:0 0 0 1px #020508,0 30px 60px #01060dcc,0 0 60px #46e7c809;isolation:isolate}
+.device:before{content:'';position:absolute;inset:4px;border-radius:calc(var(--r) - 4px);background:#04070c;box-shadow:inset 0 0 0 1px #192634;z-index:-1}
+.screen{background:#090f17;width:100%;height:100%;border-radius:calc(var(--r) - var(--pad));overflow:hidden;display:flex;flex-direction:column}
+.status{position:relative;justify-content:space-between;padding:0 22px;height:26px;font-size:12px;font-weight:750}.status svg{width:53px;height:14px;fill:currentColor;stroke:none}
+iframe{width:100%;flex:1 1 auto;min-height:0;border:0}.line{background:#0e1722;height:13px;display:grid;place-items:center}.line:before{content:'';width:140px;height:4px;border-radius:10px;background:#f1f7ffcc}
+.iphone{--r:56px;--pad:12px}.iphone .status{height:44px;padding-inline:30px;font-size:14px}
+.iphone .status:before{content:'';position:absolute;left:50%;transform:translateX(-50%);width:103px;height:29px;top:8px;background:#010307;border-radius:24px}
+.iphone .line{height:21px}.iphone.horizontal{--r:33px}.iphone.horizontal .status{display:none}
+.tablet{--r:31px;--pad:16px}.tablet .line:before{width:94px}
+.desktop{--r:24px;--pad:12px}.desktop .status,.desktop .line{display:none}
+footer{display:flex;justify-content:center;align-items:center;gap:8px;color:#95aabd;font-size:12px;padding:3px 6px 13px;letter-spacing:.1px}footer i{width:6px;height:6px;background:#58f1cd;border-radius:50%}footer b{font-weight:650;color:#c3d5e7}
+@media(max-width:1020px){header{padding:11px 15px}.brand span,.tools span{display:none}nav button{padding-inline:11px}.tools{gap:0}.tools button{width:38px;padding:0}}
+@media(max-width:700px){.brand{display:none}nav{flex:1;justify-content:space-evenly}nav button{flex:1;padding-inline:4px;gap:5px}header{gap:5px}footer{font-size:11px}}
+@media(max-width:532px){header{padding:7px 8px}nav button{flex-direction:column;gap:2px;font-size:10px;padding:0 3px;height:44px}nav{gap:1px;padding:3px}.tools button{width:30px}.tools button svg{width:18px}footer{font-size:10px;padding-bottom:6px}nav svg{width:16px;height:16px}}
+@media(max-height:580px){header{padding:4px 10px}nav{padding:2px}nav button{height:33px}footer{display:none}}
+</style></head>
+<body>
+<header>
+<div class="brand"><img src="__LOGO__" alt=""><span>NEXUS <b>CORE</b></span></div>
+<nav aria-label="Formato">
+<button data-device="iphone"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>iPhone</button>
+<button data-device="ipad"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M11 18h2"/></svg>iPad</button>
+<button data-device="tablet"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M18 11v2"/></svg>Android</button>
+<button data-device="desktop"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M7 21h10"/></svg>Desktop</button>
+</nav>
+<div class="tools">
+<button id="rotate" aria-label="Girar tela" title="Girar tela"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m-6 6a8 8 0 1 1 2 8"/><rect x="8" y="10" width="8" height="5" rx="1" transform="rotate(-35 12 12)"/></svg><span>Girar</span></button>
+<button id="reset" title="Restaurar dados da demo" aria-label="Restaurar dados da demo"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10A8.3 8.3 0 1 1 5 17"/></svg></button>
+</div></header>
+<main><div class="device" id="device"><div class="screen">
+<div class="status" aria-hidden="true"><time>09:41</time><svg viewBox="0 0 54 14"><path d="M0 4Q8-2 16 4L8 13Z M19 13 31 1V13Z M41 2H44V0H48V2H50V14H41Z"/></svg></div>
+<iframe title="NEXUS CORE Universal" srcdoc="__DOC__" allow="fullscreen"></iframe><div class="line"></div>
+</div></div></main>
+<footer><i></i><b id="label"></b> · Prévia interativa</footer>
+<script>
+const frames={iphone:[390,844,'iPhone'],ipad:[820,1180,'iPad'],tablet:[800,1280,'Tablet Android'],desktop:[1440,900,'Desktop']};
+const el=s=>document.querySelector(s),device=el('#device'),main=el('main'),rotate=el('#rotate');
+let selected=innerWidth<520?'iphone':'ipad',horizontal=selected==='ipad'&&innerWidth>innerHeight;
+function layout(){
+  const [a,b,name]=frames[selected];
+  const w=horizontal?b:a,h=horizontal?a:b;
+  device.className='device '+selected+(horizontal?' horizontal':'');
+  const edge=parseInt(getComputedStyle(device).getPropertyValue('--pad'))*2;
+  device.style.width=(w+edge)+'px';device.style.height=(h+edge)+'px';
+  const spare=innerWidth<530?10:28;
+  device.style.setProperty('--zoom',Math.min(1.13,(main.clientWidth-spare)/(w+edge),(main.clientHeight-spare)/(h+edge)));
+  document.querySelectorAll('nav button').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.device===selected)));
+  rotate.disabled=selected==='desktop';
+  el('#label').textContent=name+' · '+w+' × '+h;
+}
+document.querySelectorAll('nav button').forEach(btn=>btn.onclick=()=>{
+  selected=btn.dataset.device;horizontal=selected==='tablet'||selected==='ipad'&&innerWidth>innerHeight;
+  layout();
+});
+rotate.onclick=()=>{horizontal=!horizontal;layout()};
+el('#reset').onclick=()=>el('iframe').contentWindow.postMessage('demo:reset','*');
+new ResizeObserver(layout).observe(main);layout();
+</script></body></html>

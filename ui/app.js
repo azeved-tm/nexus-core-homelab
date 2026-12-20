@@ -202,7 +202,7 @@ function render() {
   document.title=sections[view][0]+' · NEXUS CORE'+(demo?' · Demo':'');
   const content=view==='integracoes'?integrationPage():!rows.length ? empty() : view==='inventario' ? inventory() : view==='grupos'?teamCards():
     `<div class="dashboard">${topology()}${simulated?impact():summary()}</div>${inventory(true)}`;
-  app.innerHTML=header()+`<main class="wrap">${intro()}${content}</main><footer class="wrap">NEXUS CORE 0.2 · ${demo?'Demonstração isolada · Dados fictícios descartados ao recarregar':'Dados locais · Atualização sob demanda'}</footer>`;
+  app.innerHTML=header()+`<main class="wrap">${intro()}${content}</main><footer class="wrap">NEXUS CORE 0.3.1 · Núcleo SQLite 0.2 · ${demo?'Demonstração isolada · Dados fictícios descartados ao recarregar':'Dados locais · Atualização sob demanda'}</footer>`;
   const rail=document.querySelector('.rail');
   observer.disconnect();
   if(rail) {

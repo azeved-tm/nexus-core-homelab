@@ -1,0 +1,9 @@
+faf02508b3f53c81a2ea0bd9ccb3b8a6834163a8027f5e46e85f607d517584f9  NEXUS-Piloto-0.3.1.apk
+654916a2ee7d736a9a9abec8d68a675680bc649e2a2e01ea331810446e66b376  NEXUS-Universal-demo.html
+508d5f04609ed6f383e3a1cab9ca68368547d9b9769a5783fd670665c36c868e  nexus-core-universal/web/icon-180.png
+c8459e54c3d082afa4386c94e1ae09739d96b1abb5bb3445109266e27ccd8fcb  nexus-core-universal/web/icon-192.png
+dd82c85fc97de2dbfc324bc676202f9989fc5ce288f1f064ad41776237a063c0  nexus-core-universal/web/icon-512.png
+ed78aad7c27f05c61716de959e7bcad6ac5d449cb671a47c2519af6ab0df2eb0  nexus-core-universal/web/index.html
+67636296c81736f3c28e57a73588a8bef9658ca9a6005d71560f0d1d5f531ef2  nexus-core-universal/web/manifest.webmanifest
+192815ba61a3ad5c44367b61bf2a878dde7b92ccdf002552fa9031a7039bf8b9  nexus-core-universal/web/sw.js
+8c474553e0ba4c7e1c1aa5ac2aa865d06ca2d8ee45a6d471ba84751084a3c9f8  NEXUS-Web-0.3.1.zip

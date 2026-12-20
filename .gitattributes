@@ -2,3 +2,8 @@
 *.png binary
 *.woff2 binary
 NEXUS-CORE-demo.html linguist-generated=true
+*.apk binary
+*.zip binary
+NEXUS-Universal-demo.html linguist-generated=true
+nexus-core-universal/web/index.html linguist-generated=true
+nexus-core-universal/app/src/main/assets/index.html linguist-generated=true

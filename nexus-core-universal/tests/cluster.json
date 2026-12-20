@@ -1,0 +1,9 @@
+{"data":[
+ {"type":"node","node":"fio-de-luz","status":"online"},
+ {"type":"node","node":"nuvem-de-papel","status":"offline"},
+ {"type":"storage","node":"fio-de-luz","storage":"rolo","disk":123456789,"maxdisk":234567890},
+ {"type":"qemu","node":"fio-de-luz","vmid":41001,"status":"running"},
+ {"type":"lxc","node":"nuvem-de-papel","vmid":41002,"status":"stopped"},
+ {"type":"lxc","vmid":41003,"status":"running"},
+ {"type":"qemu","vmid":41004,"template":1}
+]}

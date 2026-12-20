@@ -1,0 +1,9 @@
+<resources>
+  <style name="NexusTheme" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">#090f17</item>
+    <item name="android:statusBarColor">#090f17</item>
+    <item name="android:navigationBarColor">#0f1823</item>
+    <item name="android:colorAccent">#51edd0</item>
+    <item name="android:windowLightStatusBar">false</item>
+  </style>
+</resources>
