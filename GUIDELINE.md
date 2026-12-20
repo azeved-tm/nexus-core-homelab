@@ -4,6 +4,12 @@
 
 **Douglas Lima de Azevedo (@azeved-tm)** · Mantenedor
 
+[Primeira instalação](README.md) · [Atualizar para a 0.3.1](ATUALIZAR.md) · [Guia ilustrado em PDF](docs/NEXUS-CORE-guia.pdf)
+
+**Para conferir a instalação**, abra Ajustes e role até o fim. Procure Universal 0.3.1. Se precisar apenas de uma coleta nova, siga [Atualizar os dados](ATUALIZAR.md#dados).
+
+<img src="docs/universal-031-versao.png" width="360" alt="Identificação da candidata em Ajustes">
+
 Use este guia para avaliar o inventário e o impacto de uma indisponibilidade em um ambiente de teste autorizado. Conheça o [guia de uso](GUIA-DE-USO.md) e siga o [passo a passo](nexus-core-universal/PILOTO.md). Todos os cenários e endereços de exemplo são fictícios. Os únicos testes de rede incluídos usam a própria máquina.
 
 ## 1. Antes de instalar

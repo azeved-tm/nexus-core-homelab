@@ -1,29 +1,56 @@
-# NEXUS CORE Homelab 0.3.1 · Piloto Universal
+# NEXUS CORE Homelab · Universal 0.3.1
 
-**Mantenedor editorial e técnico — Douglas Lima de Azevedo (@azeved-tm)**
+**[Já tenho o NEXUS → Atualizar para a 0.3.1](ATUALIZAR.md)**　 |　 **[Abrir guia ilustrado em PDF](docs/NEXUS-CORE-guia.pdf)**
 
-Quais serviços podem parar se um host ficar indisponível? Use o mapa para conferir dependências, simular uma queda e decidir o que verificar primeiro. O estado exibido tem origem e horário. Uma dependência em risco pode continuar online.
-
-**A versão 0.3.1 está disponível para avaliação.** Acompanhe uma fonte HTTPS privada, revise mudanças de inventário e retome uma sessão aprovada no Android. O APK instala em paralelo ao piloto anterior. A versão web atende também iPhone, iPad e computador. Consulte as [mudanças e pendências](CHANGELOG.md).
-
-[Baixar APK Android](https://github.com/azeved-tm/nexus-core-homelab/raw/refs/heads/main/NEXUS-Piloto-0.3.1.apk) · [Baixar web](https://github.com/azeved-tm/nexus-core-homelab/raw/refs/heads/main/NEXUS-Web-0.3.1.zip) · [Baixar demo offline](https://github.com/azeved-tm/nexus-core-homelab/raw/refs/heads/main/NEXUS-Universal-demo.html) · [Código completo](https://github.com/azeved-tm/nexus-core-homelab/archive/refs/heads/main.zip) · [SHA-256](SHA256.txt)
-
-[Guia de uso](GUIA-DE-USO.md) · [Guia do operador](GUIDELINE.md) · [Instalação Universal](nexus-core-universal/PILOTO.md) · [Integrações do computador](docs/integracoes.md) · [Contribuir](CONTRIBUTING.md)
-
-## Experimente em dois minutos
-
-1. Baixe a demo offline acima e abra o HTML salvo no navegador. Selecione Android, iPad, iPhone ou Desktop e use o controle de rotação. A prévia simula o tamanho da tela com dados fictícios.
-2. Em **Integrações → Leitura simulada**, escolha 5 segundos. Toque em **Iniciar demonstração** e confirme em **Iniciar leitura**. Observe dois ciclos.
-3. No cenário fictício Estúdio Nebulosa, abra **Nebulosa-01**. Compare o estado do host, o serviço **Arquivo de som** e a execução de **Transcrição**. Uma carga em execução sem teste direto fica **Não verificado**.
-4. Toque na faixa da fonte e escolha **Simular desconexão**. A evidência continua visível, fica atrasada aos 10 segundos e expira aos 20. Reconecte a fonte fictícia. Para voltar ao início, restaure a demo.
-
-A demonstração dispensa acesso à rede e credenciais. Para guardar um inventário, abra o aplicativo instalado ou o servidor local e escolha **Usar inventário local**. O modo Local grava dados no dispositivo. Comece em perfil descartável.
-
-![Exemplo fictício do mapa do núcleo 0.2 com três hosts e seus serviços](docs/mapa.png)
+Veja quais serviços dependem de cada computador ou servidor e simule o que pode parar durante uma manutenção. A primeira tela traz uma demonstração fictícia. Você pode testar sem conta, senha ou conexão com equipamentos.
 
 <a id="instale-e-execute"></a>
 
-## Escolha onde usar
+## Primeira instalação
+
+Escolha **uma** linha. Para começar no computador, basta um navegador atualizado. Não precisa baixar o código do GitHub.
+
+| Meu aparelho | O que abrir | Como começar |
+| --- | --- | --- |
+| **Computador** | **[Baixar ZIP para computador](https://github.com/azeved-tm/nexus-core-homelab/raw/refs/heads/main/NEXUS-Computador-0.3.1.zip)** | Abra **Downloads**. No Windows, clique com o botão direito no ZIP e escolha **Extrair Tudo**. No Mac, dê dois cliques no ZIP. No Linux, escolha **Extrair aqui**. Abra a pasta extraída e dê dois cliques em **NEXUS-CORE.html**. |
+| **Celular ou tablet Android 8 ou superior** | **[Baixar APK do Android](https://github.com/azeved-tm/nexus-core-homelab/releases/download/v0.3.1/NEXUS-Piloto-0.3.1.apk)** | Com o WebView atualizado, abra **Arquivos → Downloads → NEXUS-Piloto-0.3.1.apk**. Confira a origem, toque em **Instalar → Abrir**. O ícone se chama **NEXUS RC**. |
+| **iPhone ou iPad** | Endereço privado fornecido por quem administra sua rede | Abra o endereço no **Safari → Compartilhar → Adicionar à Tela de Início → Adicionar**. Abra o novo ícone. Sem endereço? Envie ao responsável o [guia de instalação web](nexus-core-universal/PILOTO.md). |
+
+Se o Android solicitar permissão para instalar, conceda somente ao instalador de confiança pelo tempo necessário. Respeite os bloqueios do aparelho. [Conferir os arquivos baixados](ATUALIZAR.md#conferir).
+
+**Deu certo?** Procure **Visão geral** e o indicador **Demo**. Em **Ajustes**, role até o fim e confira **Universal 0.3.1 · Candidata**. Esta edição é um piloto.
+
+![Tela da versão 0.3.1 em Demo com três servidores fictícios e seus serviços](docs/universal-031-mapa.png)
+
+## Faça seu primeiro teste
+
+1. Na **Demo**, selecione **Orion-02** no mapa. No celular, use as setas para mudar de servidor.
+2. Toque em **Simular queda**. **Arquivos** e **Banco de dados** entram em risco. **Backup** já estava indisponível. A simulação preserva as observações e não desliga nada.
+3. Toque em **Encerrar simulação** para voltar ao mapa.
+
+## Use seu próprio inventário
+
+Selecione **Demo → Usar inventário local**. Em tela pequena, procure em **Ajustes**. Quando aparecer **Local**, adicione um host (a máquina que hospeda o serviço) e depois um serviço. Vincule os dois apenas se conhecer essa relação.
+
+No computador, para treinar em um perfil vazio, abra **Integrações → Escolher JSON → Abrir arquivos**. Selecione **Exemplo-ficticio.json** na pasta extraída. Confira e toque em **Importar seleção**. O resultado é um host e dois serviços. Separe o perfil de treino do perfil de trabalho.
+
+**Guarde uma cópia** em **Integrações → Exportar inventário → Salvar JSON v2**. O navegador pode perder os dados se você limpar o perfil, usar uma janela anônima ou mudar o arquivo de lugar. Guarde o JSON em local privado.
+
+## Quero ver os dados mais recentes
+
+Com uma leitura ativa, toque na faixa colorida acima do mapa e escolha **Atualizar agora**. Confira o horário da coleta. Com um arquivo importado manualmente, importe uma cópia mais recente. O ZIP para computador funciona com importação manual. Para uma fonte automática, consulte o [guia de integrações](docs/integracoes.md).
+
+<img src="docs/universal-031-atualizar.png" alt="Menu da leitura simulada com Atualizar agora" width="370">
+
+[Passo a passo de uso](GUIA-DE-USO.md) · [Atualizar ou voltar à versão anterior](ATUALIZAR.md) · [Notas da versão](https://github.com/azeved-tm/nexus-core-homelab/releases/tag/v0.3.1) · [Histórico](CHANGELOG.md)
+
+<details>
+<summary>Administração, integrações, código e edição anterior 0.2</summary>
+
+[Guia de operação](GUIDELINE.md) · [Instalação Universal](nexus-core-universal/PILOTO.md) · [Como contribuir](CONTRIBUTING.md) · [Baixar o código](https://github.com/azeved-tm/nexus-core-homelab/archive/refs/heads/main.zip) · [Prévia de telas](https://github.com/azeved-tm/nexus-core-homelab/raw/refs/heads/main/NEXUS-Universal-demo.html)
+
+
+## Como executar pelo código
 
 Para executar os comandos, baixe o código completo, extraia em uma pasta nova e abra o terminal na pasta que contém `app.py`. Para instalar apenas a web, extraia o ZIP web em uma origem HTTPS privada já autorizada. Confira as somas antes de instalar. O núcleo SQLite 0.2 permanece disponível para compatibilidade com JSON v1.
 
@@ -80,6 +107,10 @@ Faltam testes da candidata 0.3.1 em Android físico por HTTPS sem USB e em iPhon
 
 Home Assistant, Prometheus, UniFi, Frigate, voz e Garagem continuam no planejamento. O coletor Universal reconhece cargas virtuais autorizadas do Proxmox. O conector do núcleo 0.2 consulta apenas nós.
 
-[Guia ilustrado do computador](docs/NEXUS-CORE-guia.pdf) · [Demo do computador](NEXUS-CORE-demo.html) · [Manrope](ui/Manrope-LICENSE.txt) · [IBM Plex](ui/Plex-LICENSE.txt)
+[Demo do computador 0.2](NEXUS-CORE-demo.html) · [Manrope](ui/Manrope-LICENSE.txt) · [IBM Plex](ui/Plex-LICENSE.txt)
 
 Os avisos de licença das fontes se aplicam a elas. O projeto ainda não define uma licença geral para o código.
+
+</details>
+
+**Mantenedor editorial e técnico — Douglas Lima de Azevedo (@azeved-tm)**
