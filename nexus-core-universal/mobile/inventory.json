@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "origin": "Estúdio Aurora",
+  "items": [
+    {"id": "aurora", "kind": "Host", "name": "Aurora-04", "team": "Estúdio", "state": "Online", "stamp": "2026-04-12T10:20:00Z"},
+    {"id": "library", "kind": "Serviço", "name": "Biblioteca", "team": "Estúdio", "parent_id": "aurora", "icon": "folder", "state": "Online", "stamp": "2026-04-12T10:19:00Z"},
+    {"id": "sound", "kind": "Serviço", "name": "Rádio Estelar", "team": "Estúdio", "parent_id": "aurora", "icon": "music", "state": "Não verificado"}
+  ]
+}

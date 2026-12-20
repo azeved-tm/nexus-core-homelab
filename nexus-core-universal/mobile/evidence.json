@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "origin": "Estúdio Nebulosa",
+  "captured_at": "2026-04-12T10:20:00Z",
+  "items": [
+    {
+      "id": "n1", "kind": "Host", "name": "Nebulosa-01", "team": "Estúdio",
+      "basis": "runtime", "source": "Gestão fictícia", "state": "Online", "stamp": "2026-04-12T10:19:58Z",
+      "storage": [{"name": "Mídia", "used_bytes": 91268055040, "total_bytes": 107374182400, "available_bytes": 15032385536, "stamp": "2026-04-12T10:19:54Z"}],
+      "alerts": [{"id": "vol-1", "severity": "warning", "title": "Volume de mídia acima de 80%", "stamp": "2026-04-12T10:18:00Z"}]
+    },
+    {
+      "id": "s1", "kind": "Serviço", "name": "Arquivo de som", "team": "Estúdio", "icon": "music",
+      "parent_id": "n1", "link": {"basis": "observed", "source": "Mapa fictício", "stamp": "2026-04-12T10:19:50Z"},
+      "basis": "direct", "source": "Teste funcional fictício", "state": "Online", "stamp": "2026-04-12T10:19:57Z", "alerts": []
+    },
+    {
+      "id": "s2", "kind": "Serviço", "name": "Transcrição", "team": "Estúdio",
+      "basis": "runtime", "runtime": "running", "source": "Execução fictícia", "state": "Não verificado", "stamp": "2026-04-12T10:19:51Z",
+      "alerts": []
+    }
+  ]
+}
