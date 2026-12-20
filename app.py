@@ -1,3 +1,4 @@
+# NEXUS CORE Homelab · Mantenedor editorial: Douglas Lima de Azevedo (@azeved-tm)
 from datetime import datetime, timedelta, timezone
 from html import escape as e
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
