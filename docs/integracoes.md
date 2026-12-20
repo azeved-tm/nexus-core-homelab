@@ -1,10 +1,55 @@
-# NEXUS CORE 0.3.1 · Integrações
+# Integrações · Universal 0.3.1
 
-Para o **Universal 0.3.1**, siga o [passo a passo de instalação e leitura contínua](../nexus-core-universal/PILOTO.md) e o [contrato JSON v2](../nexus-core-universal/CONTRATO-V2.md).
+[Instalar](../README.md) · [Atualizar o aplicativo](../ATUALIZAR.md) · [Guia ilustrado](NEXUS-CORE-guia.pdf) · [Computador antigo 0.2](#antigo)
+
+## Veja o painel mudar sem conectar equipamentos
+
+Todos os dados das telas são fictícios. Este exercício funciona na demonstração, inclusive no computador sem rede.
+
+1. Confira se o topo diz **Demo**. Abra **Integrações → Leitura simulada**.
+2. Escolha **5 segundos** e toque em **Iniciar demonstração**.
+3. Confira os três itens do **Estúdio Nebulosa** e toque em **Iniciar leitura**.
+
+<img src="universal-031-intervalo.png" alt="Escolha de intervalo da demonstração" width="38%"> <img src="universal-031-revisao.png" alt="Revisão dos itens antes de iniciar" width="40%">
+
+A faixa colorida acima do mapa mostra o estado da fonte. Observe por pelo menos dez segundos. Selecione **Nebulosa-01** e compare o horário da coleta com o horário do item.
+
+![Mapa 0.3.1 com a leitura fictícia conectada](universal-031-leitura.png)
+
+## Teste uma interrupção
+
+Toque na faixa da fonte e escolha **Simular desconexão**. Com o intervalo de 5 segundos, a coleta fica atrasada aos 10 segundos de idade e expira aos 20. Os itens continuam visíveis. Uma interrupção de leitura sozinha não confirma uma queda.
+
+![Faixa de desconexão com o inventário fictício preservado](universal-031-offline.png)
+
+Toque na faixa e escolha **Reconectar fonte fictícia**. Confira se o horário avança. Use **Atualizar agora** para pedir uma leitura sem esperar o próximo ciclo.
+
+## Escolha como receber seus dados
+
+Saia da demonstração em **Demo → Usar inventário local**. Comece em um perfil vazio. Confira a origem, o horário e cada dependência na prévia.
+
+| O que você tem | Caminho em Integrações | Como chegam as mudanças |
+| --- | --- | --- |
+| Um arquivo JSON | **Escolher JSON → Abrir arquivos → Importar seleção** | Importe novamente quando receber uma cópia mais recente. Funciona no ZIP para computador. |
+| Um documento v2 no Android | **Acompanhar arquivo v2** | O aplicativo relê o documento escolhido. Um processo separado precisa atualizar o arquivo. |
+| Uma ponte HTTPS autorizada no Android ou no site instalado | **Atualização contínua → Conectar e revisar** | Confira a origem e os vínculos. Toque em **Iniciar leitura**. Mantenha o aplicativo aberto em primeiro plano. |
+
+![Área de integrações no modo Local da versão 0.3.1](universal-031-arquivo.png)
+
+Na leitura contínua padrão, a consulta acontece a cada 15 segundos. Aos 30 segundos a coleta está atrasada e aos 60 está expirada. Confira também a idade de cada item. Uma resposta nova pode conter observações antigas.
+
+**Para quem administra a rede.** O coletor Proxmox grava um arquivo local. Para levá-lo ao aplicativo, prepare um transporte privado autorizado. Consulte a [instalação e o pareamento](../nexus-core-universal/PILOTO.md), o [formato v2](../nexus-core-universal/CONTRATO-V2.md) e o [diagnóstico de acesso](../GUIDELINE.md). Nunca coloque credenciais no inventário.
+
+<a id="antigo"></a>
+
+---
+
+<details>
+<summary>Arquivo histórico · Instruções e telas exclusivas do computador 0.2</summary>
 
 ## Núcleo de computador 0.2 · Importação manual e JSON v1
 
-[Voltar ao projeto](../README.md) · [Guia ilustrado](NEXUS-CORE-guia.pdf) · [Arquivo JSON](#json) · [Proxmox VE](#proxmox) · [Revisão](#revisao) · [Solução de erros](#erros)
+[Voltar ao projeto](../README.md) · [Guia histórico 0.2](https://github.com/azeved-tm/nexus-core-homelab/blob/v0.3.1/docs/NEXUS-CORE-guia.pdf) · [Arquivo JSON](#json) · [Proxmox VE](#proxmox) · [Revisão](#revisao) · [Solução de erros](#erros)
 
 Na [instalação local](../README.md#instale-e-execute), abra [Integrações](http://localhost:8765/#integracoes) no mesmo computador do servidor. Confira o indicador no topo da tela.
 
@@ -136,3 +181,5 @@ O servidor aceita uma prévia por vez, com validade de dez minutos. Uma nova con
 | O cadastro desapareceu | Confira se estava na demo. Na instalação local, use a mesma pasta do projeto e preserve `local.db`. |
 
 Para relatar um erro, use o [roteiro de contribuição](../CONTRIBUTING.md) e reproduza o caso com informações inventadas. A aplicação não precisa de dados da sua infraestrutura para receber uma contribuição.
+
+</details>
