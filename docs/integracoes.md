@@ -1,4 +1,8 @@
-# Como integrar o NEXUS CORE 0.2
+# NEXUS CORE 0.3.1 · Integrações
+
+Para o **Universal 0.3.1**, siga o [passo a passo de instalação e leitura contínua](../nexus-core-universal/PILOTO.md) e o [contrato JSON v2](../nexus-core-universal/CONTRATO-V2.md).
+
+## Núcleo de computador 0.2 · Importação manual e JSON v1
 
 [Voltar ao projeto](../README.md) · [Guia ilustrado](NEXUS-CORE-guia.pdf) · [Arquivo JSON](#json) · [Proxmox VE](#proxmox) · [Revisão](#revisao) · [Solução de erros](#erros)
 
