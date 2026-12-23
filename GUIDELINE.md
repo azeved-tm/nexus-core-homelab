@@ -4,7 +4,7 @@
 
 **Douglas Lima de Azevedo (@azeved-tm)** · Mantenedor
 
-[Primeira instalação](README.md) · [Atualizar para a 0.3.1](ATUALIZAR.md) · [Guia ilustrado em PDF](docs/NEXUS-CORE-guia.pdf)
+[Primeira instalação](README.md#primeira-instalação) · [Atualizar para a 0.3.1](ATUALIZAR.md) · [Guia ilustrado em PDF](docs/NEXUS-CORE-guia.pdf)
 
 **Para conferir a instalação**, abra Ajustes e role até o fim. Procure Universal 0.3.1. Se precisar apenas de uma coleta nova, siga [Atualizar os dados](ATUALIZAR.md#dados).
 
@@ -15,13 +15,13 @@ Use este guia para avaliar o inventário e o impacto de uma indisponibilidade em
 ## 1. Antes de instalar
 
 - [ ] Registre quem autorizou a leitura, quais objetos e rotas estão no escopo, por quanto tempo e quem pode revogar o acesso. Separe uma conta de teste e um perfil descartável.
-- [ ] Preserve o aplicativo, o perfil, a versão dos arquivos web e a configuração anteriores. Com o núcleo 0.2 parado, guarde uma cópia privada do SQLite. No Universal, exporte o inventário v2 e valide sua restauração em um perfil vazio. Proteja os arquivos e o disco.
+- [ ] Se já existir uma instalação, preserve o aplicativo, o perfil, a versão dos arquivos web e a configuração anteriores. Na primeira instalação, comece em um perfil vazio. Com o núcleo 0.2 parado, guarde uma cópia privada do SQLite. No Universal, exporte o inventário v2 e valide sua restauração em um perfil vazio. Proteja os arquivos e o disco.
 - [ ] Compare as somas com as da revisão aprovada. Guarde o commit de referência fora do aparelho. Pare se a integridade, a assinatura ou a origem do instalador forem incertas.
 - [ ] Confira espaço, relógio automático e UTC nos dois lados. Desative gravações de sessão. Confirme que o painel ficará em um local com acesso restrito.
 - [ ] Android 8 ou posterior com WebView atualizado para o APK. Para a web instalada, navegador com armazenamento local e service worker em HTTPS privado. Safari em iPhone ou iPad usa **Adicionar à Tela de Início**. A [prévia HTML](NEXUS-Universal-demo.html) oferece a demo sem instalação.
 - [ ] Para o coletor, use macOS ou Linux, terminal interativo e Node.js 22 atualizado ou superior. Python 3.10+ atende a prévia local e os testes do núcleo. O APK e a demo pronta dispensam esses programas.
 
-Na raiz do código extraído, use o primeiro bloco no macOS ou o segundo no Linux. Confira os nove resultados antes de instalar.
+Na raiz do código extraído, use o primeiro bloco no macOS ou o segundo no Linux. Confira os dez resultados (incluindo o ZIP de computador) antes de instalar. Se você baixou apenas um pacote, confira a soma desse arquivo pelo [procedimento de conferência](ATUALIZAR.md#conferir).
 
 ```sh
 shasum -a 256 -c SHA256.txt

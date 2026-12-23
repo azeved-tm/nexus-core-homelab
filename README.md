@@ -1,6 +1,6 @@
 # NEXUS CORE Homelab · Universal 0.3.1
 
-**[Já tenho o NEXUS → Atualizar para a 0.3.1](ATUALIZAR.md)**　 |　 **[Abrir guia ilustrado em PDF](docs/NEXUS-CORE-guia.pdf)**
+**[Primeira instalação — comece aqui](#primeira-instalação)** · [Já tenho uma versão anterior](ATUALIZAR.md) · [Guia ilustrado em PDF](docs/NEXUS-CORE-guia.pdf)
 
 Veja quais serviços dependem de cada computador ou servidor e simule o que pode parar durante uma manutenção. A primeira tela traz uma demonstração fictícia. Você pode testar sem conta, senha ou conexão com equipamentos.
 
@@ -8,15 +8,20 @@ Veja quais serviços dependem de cada computador ou servidor e simule o que pode
 
 ## Primeira instalação
 
-Escolha **uma** linha. Para começar no computador, basta um navegador atualizado. Não precisa baixar o código do GitHub.
+**Você pode instalar diretamente a versão 0.3.1, mesmo se nunca usou o NEXUS.** Não precisa instalar as versões 0.2 ou 0.3.0 antes. Esta edição é uma candidata de piloto (pré-release), não uma versão de produção.
+
+Escolha **uma** opção. No computador, basta um navegador atualizado; não precisa baixar o código-fonte, instalar Python/Node.js ou configurar um servidor.
 
 | Meu aparelho | O que abrir | Como começar |
 | --- | --- | --- |
-| **Computador** | **[Baixar ZIP para computador](https://github.com/azeved-tm/nexus-core-homelab/raw/refs/heads/main/NEXUS-Computador-0.3.1.zip)** | Abra **Downloads**. No Windows, clique com o botão direito no ZIP e escolha **Extrair Tudo**. No Mac, dê dois cliques no ZIP. No Linux, escolha **Extrair aqui**. Abra a pasta extraída e dê dois cliques em **NEXUS-CORE.html**. |
+| **Computador** | **[Baixar ZIP para computador](https://github.com/azeved-tm/nexus-core-homelab/releases/download/v0.3.1/NEXUS-Computador-0.3.1.zip)** | Abra **Downloads**. No Windows, clique com o botão direito no ZIP e escolha **Extrair Tudo**. No Mac, dê dois cliques no ZIP. No Linux, escolha **Extrair aqui**. Abra a pasta extraída e dê dois cliques em **NEXUS-CORE.html**. |
 | **Celular ou tablet Android 8 ou superior** | **[Baixar APK do Android](https://github.com/azeved-tm/nexus-core-homelab/releases/download/v0.3.1/NEXUS-Piloto-0.3.1.apk)** | Com o WebView atualizado, abra **Arquivos → Downloads → NEXUS-Piloto-0.3.1.apk**. Confira a origem, toque em **Instalar → Abrir**. O ícone se chama **NEXUS RC**. |
-| **iPhone ou iPad** | Endereço privado fornecido por quem administra sua rede | Abra o endereço no **Safari → Compartilhar → Adicionar à Tela de Início → Adicionar**. Abra o novo ícone. Sem endereço? Envie ao responsável o [guia de instalação web](nexus-core-universal/PILOTO.md). |
+| **iPhone ou iPad** | **[Baixar ZIP web (para o administrador)](https://github.com/azeved-tm/nexus-core-homelab/releases/download/v0.3.1/NEXUS-Web-0.3.1.zip)** | Com os seis arquivos publicados em HTTPS privado autorizado, abra o endereço no **Safari → Compartilhar → Adicionar à Tela de Início → Adicionar**. Se não tiver endereço, siga o [guia de instalação web](nexus-core-universal/PILOTO.md#6-web-iphone-e-ipad). |
+| **Só quero experimentar** | **[Baixar demo HTML](https://github.com/azeved-tm/nexus-core-homelab/releases/download/v0.3.1/NEXUS-Universal-demo.html)** | Abra no navegador. A demonstração usa cenários fictícios; não use este arquivo como inventário de produção. |
 
-Se o Android solicitar permissão para instalar, conceda somente ao instalador de confiança pelo tempo necessário. Respeite os bloqueios do aparelho. [Conferir os arquivos baixados](ATUALIZAR.md#conferir).
+Antes de abrir ou instalar, confira o SHA-256 dos arquivos em [SHA256.txt](SHA256.txt) e siga as [instruções de conferência](ATUALIZAR.md#conferir). Se o Android solicitar permissão para instalar, conceda somente ao instalador de confiança pelo tempo necessário. Respeite os bloqueios do aparelho.
+
+**Já tem uma versão anterior?** Preserve seus dados e siga o [guia de atualização](ATUALIZAR.md), em vez de iniciar outro inventário.
 
 **Deu certo?** Procure **Visão geral** e o indicador **Demo**. Em **Ajustes**, role até o fim e confira **Universal 0.3.1 · Candidata**. Esta edição é um piloto.
 

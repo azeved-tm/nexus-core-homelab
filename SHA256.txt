@@ -7,3 +7,4 @@ ed78aad7c27f05c61716de959e7bcad6ac5d449cb671a47c2519af6ab0df2eb0  nexus-core-uni
 67636296c81736f3c28e57a73588a8bef9658ca9a6005d71560f0d1d5f531ef2  nexus-core-universal/web/manifest.webmanifest
 192815ba61a3ad5c44367b61bf2a878dde7b92ccdf002552fa9031a7039bf8b9  nexus-core-universal/web/sw.js
 8c474553e0ba4c7e1c1aa5ac2aa865d06ca2d8ee45a6d471ba84751084a3c9f8  NEXUS-Web-0.3.1.zip
+2f1395f6c8d9d64f2d730973ead962fce498643a8daacb87f723c1f5658e43ba  NEXUS-Computador-0.3.1.zip

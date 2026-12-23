@@ -2,7 +2,7 @@
 
 **NEXUS CORE Homelab · Douglas Lima de Azevedo (@azeved-tm) · Mantenedor**
 
-[Primeira instalação](README.md) · [Atualizar para a 0.3.1](ATUALIZAR.md) · [Guia ilustrado em PDF](docs/NEXUS-CORE-guia.pdf)
+[Primeira instalação](README.md#primeira-instalação) · [Atualizar para a 0.3.1](ATUALIZAR.md) · [Guia ilustrado em PDF](docs/NEXUS-CORE-guia.pdf)
 
 Todos os exemplos são fictícios. Use uma cópia descartável em máquina autorizada. Para configurar uma ponte, proteger credenciais ou restaurar uma instalação, siga a [GUIDELINE](GUIDELINE.md).
 
@@ -17,6 +17,9 @@ O projeto surgiu de uma dúvida comum em um homelab pequeno. Ao fazer manutenç�
 | Computador antigo 0.2 | `python3 app.py` na raiz e [painel](http://localhost:8765) | O modo Local grava em SQLite. A demo pode ser recarregada. |
 | Universal em navegador | `python3 -B nexus-core-universal/serve.py` e [aplicativo](http://127.0.0.1:8768/) | Perfil e origem do navegador. Abra sempre pelo mesmo endereço. |
 | Universal no Android | Aplicativo **NEXUS RC** | Perfil próprio, independente dos pilotos anteriores. |
+| iPhone, iPad ou web instalada | Endereço HTTPS privado autorizado, configurado pelo administrador | Armazenamento da origem e do perfil do navegador; exporte o inventário antes de fazer alterações. |
+
+A versão 0.3.1 pode ser instalada do zero, sem passar pelas versões anteriores. Se ainda não instalou, escolha seu aparelho no [guia da primeira instalação](README.md#primeira-instalação); se já tem dados, use [Atualizar](ATUALIZAR.md).
 
 O aplicativo Universal novo abre a demonstração. Para iniciar um inventário persistente, abra o seletor **Demo → Usar inventário local**. Em telas pequenas, procure o seletor em **Ajustes**. Verifique o rótulo **Local** antes de importar. Não misture uma amostra de teste com um inventário que será usado na operação.
 

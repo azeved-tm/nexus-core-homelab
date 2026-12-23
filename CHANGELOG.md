@@ -4,6 +4,8 @@
 
 ## Universal 0.3.1 · Piloto em avaliação
 
+- Distribuição esclarecida: primeira instalação direta da 0.3.1, ZIP para computador também disponível no [release](https://github.com/azeved-tm/nexus-core-homelab/releases/tag/v0.3.1), APK Android e ZIP web para hospedagem privada. Revisão documental, sem mudança do software ou da etiqueta de pré-release.
+
 - Acesso por HTTPS com leitura exclusiva, sem seguir redirecionamentos. O APK permite escolher a CA pública da fonte e comparar sua impressão digital. A verificação de nome permanece ativa.
 - Retomada opcional no Android após aprovar a primeira leitura. Acesso cifrado com chave do Android Keystore. O modo painel local é lembrado ao reabrir.
 - Mudanças de inventário, identificação remota ou vínculo exigem revisão. A tolerância de até três segundos aguarda o relógio local sem reescrever a coleta.

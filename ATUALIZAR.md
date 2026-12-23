@@ -2,6 +2,8 @@
 
 [Primeira instalação](README.md) · [Guia com imagens, página 4](docs/NEXUS-CORE-guia.pdf) · [Ajuda técnica](GUIDELINE.md)
 
+Este guia é para quem já usa uma versão do NEXUS. Se nunca instalou, comece pela [primeira instalação](README.md#primeira-instalação); você não precisa de uma versão anterior.
+
 **Abra Ajustes e role até o fim.** Já aparece **Universal 0.3.1**? Você está na versão deste guia. Para trazer uma coleta nova, vá direto a [Atualizar os dados](#dados). A instalação de versões é manual.
 
 <img src="docs/universal-031-versao.png" width="380" alt="Ajustes com a versão Universal 0.3.1 no rodapé">
@@ -25,7 +27,7 @@
 
 ### Computador
 
-1. [Baixe o ZIP 0.3.1](https://github.com/azeved-tm/nexus-core-homelab/raw/refs/heads/main/NEXUS-Computador-0.3.1.zip). Extraia em uma **pasta nova**. No Windows, clique com o botão direito e escolha **Extrair Tudo**. No Mac, dê dois cliques no ZIP.
+1. [Baixe o ZIP 0.3.1](https://github.com/azeved-tm/nexus-core-homelab/releases/download/v0.3.1/NEXUS-Computador-0.3.1.zip). Extraia em uma **pasta nova**. No Windows, clique com o botão direito e escolha **Extrair Tudo**. No Mac, dê dois cliques no ZIP.
 2. Abra a pasta extraída e dê dois cliques em **NEXUS-CORE.html**. Se abrir um editor, clique com o botão direito e escolha **Abrir com** e seu navegador. Use uma janela comum.
 3. Guarde a pasta anterior. Este modo funciona localmente, com importação manual. O servidor antigo aberto por `app.py` continua sendo o 0.2.
 
@@ -62,9 +64,9 @@ Com a fonte conectada, toque na faixa acima do mapa e em **Atualizar agora**. Co
 
 <a id="conferir"></a>
 
-## Conferência opcional do download
+## Conferência do download
 
-Compare o SHA-256 do arquivo com [as somas da versão](SHA256.txt) para Android e web. Para o ZIP de computador, o valor é `2f1395f6c8d9d64f2d730973ead962fce498643a8daacb87f723c1f5658e43ba`.
+Antes de instalar, compare o SHA-256 de cada arquivo baixado com [as somas da distribuição atual](SHA256.txt), que incluem o ZIP de computador. O SHA256.txt original anexado ao release em 20/12 não incluía esse ZIP; seu valor verificado é `2f1395f6c8d9d64f2d730973ead962fce498643a8daacb87f723c1f5658e43ba`.
 
 Abra um terminal na pasta do download. No PowerShell use `Get-FileHash .\NEXUS-Computador-0.3.1.zip`. No macOS use `shasum -a 256 NEXUS-Computador-0.3.1.zip`. No Linux use `sha256sum NEXUS-Computador-0.3.1.zip`. Para outros arquivos, troque o nome no comando. Se o valor divergir, interrompa a instalação.
 
