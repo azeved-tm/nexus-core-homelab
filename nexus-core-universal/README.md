@@ -4,7 +4,7 @@
 
 Consulte o inventário e entenda o impacto de uma falha pelo celular ou tablet. A linha 0.3 acrescenta atualização periódica, alertas da origem, uso de armazenamento por volume e evidência própria para cada vínculo. O piloto não executa comandos em equipamentos.
 
-**[Instalação passo a passo, diagnóstico e retorno](PILOTO.md)** · **[Contrato NEXUS JSON v2](CONTRATO-V2.md)** · **[Amostra v2 fictícia](mobile/evidence.json)**
+**[Primeira instalação e downloads](../README.md#primeira-instalação)** · [Instalação técnica, diagnóstico e retorno](PILOTO.md) · **[Contrato NEXUS JSON v2](CONTRATO-V2.md)** · **[Amostra v2 fictícia](mobile/evidence.json)**
 
 ## Comece sem credenciais
 
@@ -42,7 +42,7 @@ O mapa suporta simular a queda de Orion-02 na demonstração e importar o cenár
 
 ## Parear e retomar no Android
 
-1. Confira as somas em [SHA256.txt](../SHA256.txt). Instale o APK de teste **NEXUS RC** em Android 8 ou posterior com WebView atualizado. Preserve o perfil anterior.
+1. Confira as somas em [SHA256.txt](../SHA256.txt). Instale o APK de teste **NEXUS RC** em Android 8 ou posterior com WebView atualizado. Se houver uma versão anterior, preserve seu perfil; na primeira instalação, comece em Demo.
 2. Em **Local → Integrações → Atualização contínua**, escolha o intervalo e **Conectar e revisar**. Use uma origem privada já autorizada, só o token de leitura da ponte e, se necessário, o certificado público da CA confirmado por SHA-256. A seção 5 do [passo a passo](PILOTO.md) descreve a rota e o pareamento.
 3. Marque **Retomar esta leitura** apenas em aparelho protegido. Sem essa escolha, o segredo fica em memória durante a sessão. Confira a origem, os itens, a evidência de cada vínculo e os horários antes de tocar em **Iniciar leitura**. O acesso persistente é cifrado com uma chave no Android Keystore.
 4. Reabra em primeiro plano. Com a retomada ligada e o conjunto aprovado intacto, o APK consulta a mesma fonte. Mudanças de inventário ou vínculo exigem revisão. Use **Encerrar e esquecer acesso** para retirar a autorização local. Não há inicialização automática no boot.

@@ -4,13 +4,13 @@
 
 Os cenários e nomes de exemplo são fictícios. A coleta no computador, a transferência dos dados e a atualização da tela são três etapas independentes. Comece pela demo. Verifique o resultado de cada etapa antes de usar uma fonte já autorizada. O app e o coletor não modificam equipamentos.
 
-A versão 0.3.1 é uma candidata de piloto. A instalação em aparelho físico precisa de validação própria.
+A versão 0.3.1 é uma candidata de piloto. Pode ser instalada diretamente, sem as versões anteriores. Para os downloads e instruções de primeira instalação por aparelho, consulte o [guia principal](../README.md#primeira-instalação). A instalação em aparelho físico precisa de validação própria.
 
 ## 1. Conferir o pacote e preservar o ambiente anterior
 
 1. Trabalhe em uma cópia local da candidata. Entre na raiz, ao lado de `GUIDELINE.md` e `SHA256.txt`. No macOS execute o primeiro bloco. No Linux, substitua `shasum -a 256` por `sha256sum`.
-2. Confira as nove somas do APK, da demo, do ZIP web e dos seis arquivos web. Se ocorrer divergência, pare antes de instalar. As somas detectam alterações nos componentes. Compare as somas com as da revisão aprovada por um canal confiável.
-3. Na instalação anterior, escolha **Local → Integrações → Exportar inventário → Salvar JSON v2**. Preserve o perfil original e guarde a cópia em armazenamento privado fora do projeto e de qualquer site. O JSON é legível e não restaura o histórico, a configuração, a identidade original de cada importação nem uma sessão de leitura.
+2. Confira as dez somas do APK, da demo, do ZIP de computador, do ZIP web e dos seis arquivos web. Se baixou apenas um pacote, confira a soma desse arquivo conforme o [guia de conferência](../ATUALIZAR.md#conferir). Se ocorrer divergência, pare antes de instalar. As somas detectam alterações nos componentes. Compare as somas com as da revisão aprovada por um canal confiável.
+3. Se houver uma instalação anterior, escolha **Local → Integrações → Exportar inventário → Salvar JSON v2**. Preserve o perfil original e guarde a cópia em armazenamento privado fora do projeto e de qualquer site. Na primeira instalação, pule a etapa de preservação e comece em um perfil vazio. O JSON é legível e não restaura o histórico, a configuração, a identidade original de cada importação nem uma sessão de leitura.
 
 ```sh
 shasum -a 256 -c SHA256.txt
