@@ -49,9 +49,9 @@ Na leitura contínua padrão, a consulta acontece a cada 15 segundos. Aos 30 seg
 
 ## Núcleo de computador 0.2 · Importação manual e JSON v1
 
-[Voltar ao projeto](../README.md) · [Guia histórico 0.2](https://github.com/azeved-tm/nexus-core-homelab/blob/v0.3.1/docs/NEXUS-CORE-guia.pdf) · [Arquivo JSON](#json) · [Proxmox VE](#proxmox) · [Revisão](#revisao) · [Solução de erros](#erros)
+[Voltar ao projeto](../README.md) · [Arquivo JSON](#json) · [Proxmox VE](#proxmox) · [Revisão](#revisao) · [Solução de erros](#erros)
 
-Na [instalação local](../README.md#instale-e-execute), abra [Integrações](http://localhost:8765/#integracoes) no mesmo computador do servidor. Confira o indicador no topo da tela.
+Na [instalação local da edição antiga 0.2](../README.md#como-executar-pelo-código), abra [Integrações](http://localhost:8765/#integracoes) no mesmo computador do servidor. Confira o indicador no topo da tela.
 
 - **Dados fictícios** permite treinar com respostas simuladas. Para recomeçar, recarregue. Não informe credenciais na demo.
 - **Local** permite importar e salvar os itens no banco desse computador. Não há sincronização automática.
